@@ -3,6 +3,7 @@
 <html lang="en" dir="ltr">
   <head>
     {% load static %}
+    {% load socialaccount %}
     <meta charset="utf-8" />
     <title>Register</title>
     <link rel="stylesheet" href="{% static 'style.css' %}" />
@@ -55,6 +56,12 @@
 
         <!-- <div class="pass">Forgot Password?</div> -->
         <input type="submit" value="Register" />
+
+        
+        <br>
+        <button onclick="window.location.href = '{% provider_login_url 'google' %}' " type="button" class="login-with-google-btn" >
+            <b>Sign up with Google</b>
+        </button>
         <div class="signup_link">
           Already have an account? <a href="{% url 'login' %}">Login</a>
         </div>
